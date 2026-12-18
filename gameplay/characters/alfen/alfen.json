@@ -1,0 +1,129 @@
+{
+    "version": "1.0.2",
+    "name": "alfen",
+    "assetPath": "alfen",
+    "renderType": "sparrow",
+    "scale": 6,
+    "healthIcon": {
+        "flipX": false,
+        "id": "alfen",
+        "isPixel": false,
+        "offsets": [
+            0,
+            0
+        ],
+        "scale": 1,
+        "shouldBop": true
+    },
+    "offsets": [
+        0,
+        0
+    ],
+    "cameraOffsets": [
+        0,
+        0
+    ],
+    "isPixel": true,
+    "singTime": 8,
+    "animations": [
+        {
+            "frameIndices": [
+                1
+            ],
+            "name": "singLEFT",
+            "prefix": "Alfen"
+        },
+        {
+            "frameIndices": [
+                0
+            ],
+            "name": "idle",
+            "prefix": "Alfen"
+        },
+        {
+            "frameIndices": [
+                2
+            ],
+            "name": "singDOWN",
+            "prefix": "Alfen"
+        },
+        {
+            "frameIndices": [
+                3
+            ],
+            "name": "singUP",
+            "prefix": "Alfen"
+        },
+        {
+            "frameIndices": [
+                4
+            ],
+            "name": "singRIGHT",
+            "prefix": "Alfen"
+        },
+        {
+            "frameIndices": [
+                5
+            ],
+            "name": "singLEFTmiss",
+            "prefix": "Alfen"
+        },
+        {
+            "frameIndices": [
+                6
+            ],
+            "name": "singDOWNmiss",
+            "prefix": "Alfen"
+        },
+        {
+            "frameIndices": [
+                7
+            ],
+            "name": "singUPmiss",
+            "prefix": "Alfen"
+        },
+        {
+            "frameIndices": [
+                8
+            ],
+            "name": "singRIGHTmiss",
+            "prefix": "Alfen"
+        },
+        {
+            "frameIndices": [
+                9
+            ],
+            "name": "firstDeath",
+            "prefix": "Alfen"
+        },
+        {
+            "frameIndices": [
+                10,
+                11,
+                12,
+                13,
+                14
+            ],
+            "frameRate": 4,
+            "name": "deathLoop",
+            "prefix": "Alfen"
+        },
+        {
+            "frameIndices": [
+                9
+            ],
+            "name": "deathConfirm",
+            "prefix": "Alfen"
+        }
+    ],
+    "startingAnimation": "idle",
+    "flipX": false,
+    "atlasSettings": {
+        "applyStageMatrix": false,
+        "cacheOnLoad": false,
+        "filterQuality": 1,
+        "postStageMatrixApply": false,
+        "swfMode": true,
+        "useRenderTexture": false
+    }
+}
