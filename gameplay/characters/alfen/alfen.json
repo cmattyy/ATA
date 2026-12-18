@@ -117,7 +117,7 @@
         }
     ],
     "startingAnimation": "idle",
-    "flipX": false,
+    "flipX": true,
     "atlasSettings": {
         "applyStageMatrix": false,
         "cacheOnLoad": false,
