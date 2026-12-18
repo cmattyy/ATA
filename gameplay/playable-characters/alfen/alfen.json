@@ -1,0 +1,192 @@
+{
+  "version": "1.0.0",
+  "name": "Alfen",
+  "ownedChars": [
+    "alfen"
+  ],
+  "showUnownedChars": true,
+  "unlocked": false,
+  "freeplayStyle": "alfen",
+  "stickerPack": "standard-alfen",
+  "freeplayDJ": {
+    "assetPath": "ui/freeplay/dj/alfen/freeplay-alfen",
+    "scriptClass": "alfen.ui.freeplay.dj.AlfenFreeplayDJ",
+    "fistPump": {
+      "introStartFrame": 0,
+      "introEndFrame": 0,
+
+      "loopStartFrame": 0,
+      "loopEndFrame": 0,
+
+      "introBadStartFrame": 0,
+      "introBadEndFrame": 0,
+
+      "loopBadStartFrame": 0,
+      "loopBadEndFrame": 0
+    },
+    "charSelect": {
+      "transitionDelay": 0.45
+    },
+    "text1": "ALFEN",
+    "text2": "ELEPHANT",
+    "text3": "NWORD",
+    "useAnimatePosition": true,
+    "animations": [
+    ]
+  },
+  "charSelect": {
+    "position": 2,
+    "assetPath": "ui/character-select/characters/bf",
+    "gf": {
+      "assetPath": "ui/character-select/characters/bf",
+      "visualizer": false
+    }
+  },
+  "results": {
+    "music": {
+      "PERFECT_GOLD": "gameplay/playable-characters/bf/results/music/results-perfect",
+      "PERFECT": "gameplay/playable-characters/bf/results/music/results-perfect",
+      "EXCELLENT": "gameplay/playable-characters/bf/results/music/results-excellent",
+      "GREAT": "gameplay/playable-characters/bf/results/music/results-normal",
+      "GOOD": "gameplay/playable-characters/bf/results/music/results-normal",
+      "SHIT": "gameplay/playable-characters/bf/results/music/results-shit"
+    },
+    "perfectGold": [
+      {
+        "renderType": "animateatlas",
+        "assetPath": "gameplay/playable-characters/bf/results/graphics/results-perfect/bed",
+        "scriptClass": "BFBedPerfectResults",
+        "startFrameLabel": "INTRO",
+        "filter": "naughty",
+        "zIndex": 500,
+        "offsets": [403, -305],
+        "loopFrameLabel": "LOOP START"
+      },
+      {
+        "renderType": "animateatlas",
+        "assetPath": "gameplay/playable-characters/bf/results/graphics/results-perfect/hearts",
+        "filter": "naughty",
+        "zIndex": 501,
+        "delay": 4.41,
+        "offsets": [630, 300],
+        "loopFrame": 43
+      },
+      {
+        "renderType": "animateatlas",
+        "scriptClass": "BFBedPerfectResults",
+        "startFrameLabel": "INTRO 2",
+        "filter": "safe",
+        "zIndex": 500,
+        "offsets": [403, -305],
+        "loopFrameLabel": "LOOP 2"
+      },
+      {
+        "renderType": "animateatlas",
+        "assetPath": "gameplay/playable-characters/bf/results/graphics/results-perfect/tickle-fight",
+        "filter": "safe",
+        "zIndex": 501,
+        "delay": 4.41,
+        "offsets": [413, 314],
+        "scale": 0.6,
+        "sound": "gameplay/playable-characters/bf/results/sounds/results-perfect/tickle-fight",
+        "loopFrameLabel": "LOOP"
+      }
+    ],
+    "perfect": [
+      {
+        "renderType": "animateatlas",
+        "assetPath": "gameplay/playable-characters/bf/results/graphics/results-perfect/bed",
+        "scriptClass": "BFBedPerfectResults",
+        "startFrameLabel": "INTRO",
+        "filter": "naughty",
+        "zIndex": 500,
+        "offsets": [403, -305],
+        "loopFrameLabel": "LOOP START"
+      },
+      {
+        "renderType": "animateatlas",
+        "assetPath": "gameplay/playable-characters/bf/results/graphics/results-perfect/hearts",
+        "filter": "naughty",
+        "zIndex": 501,
+        "delay": 4.41,
+        "offsets": [630, 300],
+        "loopFrame": 43
+      },
+      {
+        "renderType": "animateatlas",
+        "scriptClass": "BFBedPerfectResults",
+        "startFrameLabel": "INTRO 2",
+        "filter": "safe",
+        "zIndex": 500,
+        "offsets": [403, -305],
+        "loopFrameLabel": "LOOP 2"
+      },
+      {
+        "renderType": "animateatlas",
+        "assetPath": "gameplay/playable-characters/bf/results/graphics/results-perfect/tickle-fight",
+        "filter": "safe",
+        "zIndex": 501,
+        "delay": 4.41,
+        "offsets": [413, 314],
+        "scale": 0.6,
+        "sound": "gameplay/playable-characters/bf/results/sounds/results-perfect/tickle-fight",
+        "loopFrameLabel": "LOOP"
+      }
+    ],
+    "excellent": [
+      {
+        "renderType": "animateatlas",
+        "assetPath": "gameplay/playable-characters/bf/results/graphics/results-excellent",
+        "zIndex": 500,
+        "offsets": [560.85, -410.35],
+        "loopFrame": 29
+      }
+    ],
+    "great": [
+      {
+        "renderType": "animateatlas",
+        "assetPath": "gameplay/playable-characters/bf/results/graphics/results-great/gf",
+        "scale": 0.93,
+        "delay": 0.25,
+        "offsets": [563.364, -123.186],
+        "zIndex": 499,
+        "loopFrame": 9
+      },
+      {
+        "renderType": "animateatlas",
+        "assetPath": "gameplay/playable-characters/bf/results/graphics/results-great/bf",
+        "scale": 0.93,
+        "zIndex": 500,
+        "offsets": [655.3, -247.95],
+        "loopFrame": 15
+      }
+    ],
+    "good": [
+      {
+        "renderType": "animateatlas",
+        "assetPath": "gameplay/playable-characters/bf/results/graphics/results-good/bf",
+        "zIndex": 501,
+        "offsets": [645.4, -214.8],
+        "loopFrame": 14
+      },
+      {
+        "renderType": "sparrow",
+        "assetPath": "gameplay/playable-characters/bf/results/graphics/results-good/gf",
+        "zIndex": 500,
+        "delay": 0.91,
+        "offsets": [629, 323],
+        "loopFrame": 9
+      }
+    ],
+    "loss": [
+      {
+        "renderType": "animateatlas",
+        "assetPath": "gameplay/playable-characters/bf/results/graphics/results-shit",
+        "scriptClass": "BFShitResults",
+        "zIndex": 500,
+        "offsets": [570.5, -390.5],
+        "loopFrameLabel": "Loop Start"
+      }
+    ]
+  }
+}
