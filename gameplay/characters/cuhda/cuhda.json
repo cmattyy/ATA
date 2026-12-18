@@ -1,0 +1,63 @@
+{
+    "version": "1.0.2",
+    "name": "cuhda",
+    "assetPath": "cuhda",
+    "renderType": "sparrow",
+    "scale": 6,
+    "healthIcon": {
+        "flipX": false,
+        "id": "cuhda",
+        "isPixel": true,
+        "offsets": [
+            0,
+            0
+        ],
+        "scale": 1,
+        "shouldBop": true
+    },
+    "offsets": [
+        0,
+        0
+    ],
+    "cameraOffsets": [
+        0,
+        0
+    ],
+    "isPixel": true,
+    "singTime": 8,
+    "animations": [
+        {
+            "frameIndices": [
+                0
+            ],
+            "name": "idle",
+            "prefix": "Cuhda",
+            "frameRate": 4
+        },
+        {
+            "frameIndices": [
+                1,
+                2,
+                3,
+                3,
+                3,
+                3,
+                2,
+                1
+            ],
+            "name": "cheer",
+            "prefix": "Cuhda",
+            "frameRate": 4
+        }
+    ],
+    "startingAnimation": "idle",
+    "flipX": false,
+    "atlasSettings": {
+        "applyStageMatrix": false,
+        "cacheOnLoad": false,
+        "filterQuality": 1,
+        "postStageMatrixApply": false,
+        "swfMode": true,
+        "useRenderTexture": false
+    }
+}

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="cuhda.png">
+	<!-- Created with Adobe Animate version 23.0.0.407 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Cuhda0000" x="4" y="4" width="32" height="32"/>
+	<SubTexture name="Cuhda0001" x="44" y="4" width="32" height="32"/>
+	<SubTexture name="Cuhda0002" x="84" y="4" width="32" height="32"/>
+	<SubTexture name="Cuhda0003" x="4" y="44" width="32" height="32"/>
+</TextureAtlas>

@@ -7,7 +7,7 @@
     "healthIcon": {
         "flipX": false,
         "id": "alfen",
-        "isPixel": false,
+        "isPixel": true,
         "offsets": [
             0,
             0

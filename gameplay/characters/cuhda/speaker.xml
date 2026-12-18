@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="speaker.png">
+	<!-- Created with Adobe Animate version 23.0.0.407 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Cuhda Speaker0000" x="0" y="0" width="32" height="32"/>
+	<SubTexture name="Cuhda Speaker0001" x="32" y="0" width="32" height="32"/>
+	<SubTexture name="Cuhda Speaker0002" x="0" y="32" width="32" height="32"/>
+</TextureAtlas>
