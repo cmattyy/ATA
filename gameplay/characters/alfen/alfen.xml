@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="alfen.png">
+	<!-- Created with Adobe Animate version 23.0.0.407 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Alfen0000" x="0" y="0" width="16" height="24"/>
+	<SubTexture name="Alfen0001" x="16" y="0" width="16" height="24"/>
+	<SubTexture name="Alfen0002" x="32" y="0" width="16" height="24"/>
+	<SubTexture name="Alfen0003" x="48" y="0" width="16" height="24"/>
+	<SubTexture name="Alfen0004" x="64" y="0" width="16" height="24"/>
+	<SubTexture name="Alfen0005" x="80" y="0" width="16" height="24"/>
+	<SubTexture name="Alfen0006" x="96" y="0" width="16" height="24"/>
+	<SubTexture name="Alfen0007" x="112" y="0" width="16" height="24"/>
+	<SubTexture name="Alfen0008" x="0" y="24" width="16" height="24"/>
+	<SubTexture name="Alfen0009" x="16" y="24" width="16" height="24"/>
+	<SubTexture name="Alfen0010" x="32" y="24" width="16" height="24"/>
+	<SubTexture name="Alfen0011" x="48" y="24" width="16" height="24"/>
+	<SubTexture name="Alfen0012" x="64" y="24" width="16" height="24"/>
+	<SubTexture name="Alfen0013" x="80" y="24" width="16" height="24"/>
+	<SubTexture name="Alfen0014" x="96" y="24" width="16" height="24"/>
+</TextureAtlas>
