@@ -1,0 +1,75 @@
+{
+    "version": "1.0.2",
+    "name": "misoisa",
+    "assetPath": "misoisa",
+    "renderType": "sparrow",
+    "scale": 6,
+    "healthIcon": {
+        "flipX": false,
+        "id": "misoisa",
+        "isPixel": true,
+        "offsets": [
+            0,
+            0
+        ],
+        "scale": 1,
+        "shouldBop": true
+    },
+    "offsets": [
+        0,
+        0
+    ],
+    "cameraOffsets": [
+        0,
+        0
+    ],
+    "isPixel": true,
+    "singTime": 8,
+    "animations": [
+        {
+            "frameIndices": [
+                0
+            ],
+            "name": "idle",
+            "prefix": "Misoisa"
+        },
+        {
+            "frameIndices": [
+                1
+            ],
+            "name": "singLEFT",
+            "prefix": "Misoisa"
+        },
+        {
+            "frameIndices": [
+                2
+            ],
+            "name": "singDOWN",
+            "prefix": "Misoisa"
+        },
+        {
+            "frameIndices": [
+                3
+            ],
+            "name": "singUP",
+            "prefix": "Misoisa"
+        },
+        {
+            "frameIndices": [
+                4
+            ],
+            "name": "singRIGHT",
+            "prefix": "Misoisa"
+        }
+    ],
+    "startingAnimation": "idle",
+    "flipX": false,
+    "atlasSettings": {
+        "applyStageMatrix": false,
+        "cacheOnLoad": false,
+        "filterQuality": 1,
+        "postStageMatrixApply": false,
+        "swfMode": true,
+        "useRenderTexture": false
+    }
+}
