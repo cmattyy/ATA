@@ -106,7 +106,8 @@
             ],
             "frameRate": 4,
             "name": "deathLoop",
-            "prefix": "Alfen"
+            "prefix": "Alfen",
+            "looped": true
         },
         {
             "frameIndices": [
